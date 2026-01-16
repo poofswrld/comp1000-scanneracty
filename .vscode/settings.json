@@ -1,0 +1,5 @@
+{
+    "java.inlayHints.parameterNames.enabled": "none",
+    "java.format.settings.url": "~/.vscode/java-format-style.xml",
+    "java.debug.settings.enableRunDebugCodeLens": false
+}

@@ -1,0 +1,7 @@
+# This is a file telling git to ignore the following files
+/target/
+/bin/
+/.idea/
+.classpath
+.project
+.settings
