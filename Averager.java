@@ -1,4 +1,4 @@
-// TODO: Include import here
+import java.util.Scanner;
 
 /**
  * TODO: Describe what this program does
@@ -11,14 +11,17 @@ public class Averager {
     @SuppressWarnings("resource")
     public static void main(String[] args) {
         // Step 1: Create Scanner
-
+        Scanner input = new Scanner(System.in);
         // Step 2: Prompt for A
-
+        System.out.print("A: ");
+        int a = input.nextInt();
         // Step 3: Prompt for B
-
+        System.out.print("B: ");
+        int b = input.nextInt();
         // Step 4: Calculate the average
-
+        double average = (a + b) / 2.0;
         // Step 5: Print the average
+        System.out.printf("Average: %f%n " , average);
 
     }
 }
