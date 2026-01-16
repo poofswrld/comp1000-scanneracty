@@ -18,8 +18,11 @@ public class Averager {
         // Step 3: Prompt for B
         System.out.print("B: ");
         int b = input.nextInt();
+        // Step 4: Prompt for C
+        System.out.print("C: ");
+        int c = input.nextInt();
         // Step 4: Calculate the average
-        double average = (a + b) / 2.0;
+        double average = (a + b + c) / 3.0;
         // Step 5: Print the average
         System.out.printf("Average: %f%n " , average);
 
