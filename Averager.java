@@ -24,7 +24,7 @@ public class Averager {
         // Step 4: Calculate the average
         double average = (a + b + c) / 3.0;
         // Step 5: Print the average
-        System.out.printf("Average: %f%n " , average);
+        System.out.printf("Average: %f%n" , average);
 
     }
 }
